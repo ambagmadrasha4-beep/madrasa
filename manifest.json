@@ -1,0 +1,32 @@
+{
+ "name": "জামিয়া আবু তাওয়ামা (রহ.) আমবাগ কওমি মাদ্রাসা",
+ "short_name": "আমবাগ মাদ্রাসা",
+ "description": "জামিয়া আবু তাওয়ামা (রহ.) আমবাগ কওমি মাদ্রাসা — ব্যবস্থাপনা অ্যাপ",
+ "lang": "bn",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#08141a",
+ "theme_color": "#08141a",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./"
+}
